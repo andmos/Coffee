@@ -39,3 +39,5 @@ Wilfa Svart icon by [alexagv](https://github.com/alexagv). All other icons by [E
 [Roasteries](misc/Roasteries.csv) - List of my favorite coffee roasters and where to find them.
 
 [Burr grinder repairability ranking](https://durablepicks.com/kitchen/burr-grinder-repairability-ranking/) - Which burr grinders from Baratza, Comandante, Fellow and others can actually be fixed when they wear out.
+
+[Espresso Map](https://espressomap.app/) - Find cafés across the US and Canada by their espresso machine or house beans.
